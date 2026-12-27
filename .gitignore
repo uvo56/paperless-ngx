@@ -13,3 +13,4 @@ backups/
 # Status der Backup-Dienste; Ordner bleibt im Repo, damit Docker ihn nicht als root anlegt
 backup-status/*
 !backup-status/.gitkeep
+/import-prod3/
