@@ -9,7 +9,7 @@ Andere Projekte (z. B. `/opt/stacks/eingangsrechnungen`) nutzen ihn nur über di
 
 - Antworte auf Deutsch, knapp und direkt. Erkläre Shell- und Docker-Befehle kurz, weil der Betreiber Linux-Grundkenntnisse hat.
 - Arbeite in kleinen Schritten. Nach jedem abgeschlossenen Schritt erfolgt ein Git-Commit mit einer deutschen Commit-Nachricht.
-- Prüfe API- und Konfigurationsdetails in der offiziellen Doku der eingesetzten Version (`docs/` im Paperless-Repo am Tag `v3.2.1`), statt zu raten.
+- Prüfe API- und Konfigurationsdetails in der offiziellen Doku der eingesetzten Version (`docs/` im Paperless-Repo am Tag `v3.6.3`), statt zu raten.
 - Doku (README, Betriebshandbuch) auf Deutsch und für Einsteiger.
 
 ## Datenschutz und Sicherheit (verbindlich)

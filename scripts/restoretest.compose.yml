@@ -18,7 +18,7 @@ services:
       interval: 5s
       retries: 10
   webserver:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.2.1
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.3
     depends_on:
       db:
         condition: service_healthy

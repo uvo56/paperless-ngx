@@ -2,7 +2,7 @@
 # Start:  docker compose up -d
 # Zugangsdaten und hostspezifische Werte kommen aus .env (Vorlage: .env.example),
 # optionale Zusatzfunktionen (Mailversand, KI) aus paperless-extra.env.
-# Aufbau nach dem offiziellen Beispiel docker/compose/docker-compose.postgres-tika.yml (v3.2.1).
+# Aufbau nach dem offiziellen Beispiel docker/compose/docker-compose.postgres-tika.yml (v3.6.3).
 # Alle Optionen: https://docs.paperless-ngx.com/configuration/
 
 name: paperless-ngx
@@ -78,7 +78,7 @@ services:
     logging: *logging
 
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:8.37
+    image: docker.io/gotenberg/gotenberg:8.38
     restart: unless-stopped
     # Wandelt E-Mails per Chromium um: ohne JavaScript und ohne externe Inhalte
     # (keine Tracking-Pixel), wie im offiziellen Beispiel.
@@ -96,7 +96,7 @@ services:
     logging: *logging
 
   webserver:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.2.1
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.3
     restart: unless-stopped
     depends_on:
       db:
@@ -165,7 +165,7 @@ services:
   # Tägliches Backup 2: vollständiger Export aller Dokumente und Metadaten mit dem
   # offiziellen document_exporter (inkrementell nach backups/export)
   export-backup:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.2.1
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.3
     restart: unless-stopped
     depends_on:
       webserver:

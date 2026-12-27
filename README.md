@@ -13,10 +13,10 @@ Weboberfläche: **http://192.168.103.86:8000**
 
 | Dienst | Version | Aufgabe |
 |---|---|---|
-| `webserver` | Paperless-ngx 3.2.1 | Weboberfläche, API, Verarbeitung der Dokumente |
+| `webserver` | Paperless-ngx 3.6.3 | Weboberfläche, API, Verarbeitung der Dokumente |
 | `db` | PostgreSQL 18.6 | Datenbank (nur intern erreichbar) |
 | `broker` | Valkey 9.1.2 | Warteschlange für Hintergrundaufgaben |
-| `tika`, `gotenberg` | 3.3.1.0, 8.37 | Office-Dokumente und E-Mails in PDF umwandeln |
+| `tika`, `gotenberg` | 3.3.1.0, 8.38 | Office-Dokumente und E-Mails in PDF umwandeln |
 | `db-backup`, `export-backup` | – | tägliche Backups (Datenbank-Dump und Dokument-Export) |
 
 Der Stack teilt keine Container, Datenbanken, Volumes oder Zugangsdaten mit anderen Anwendungen.
