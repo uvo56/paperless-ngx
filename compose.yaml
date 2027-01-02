@@ -23,6 +23,9 @@ x-paperless-env: &paperless-env
   PAPERLESS_DBPASS: ${POSTGRES_PASSWORD}
   PAPERLESS_SECRET_KEY: ${PAPERLESS_SECRET_KEY}
   PAPERLESS_URL: ${PAPERLESS_URL}
+  # Zugriff zusätzlich über die IP (z. B. über NetBird ohne interne Namensauflösung); leer = nur PAPERLESS_URL
+  PAPERLESS_ALLOWED_HOSTS: ${PAPERLESS_ALLOWED_HOSTS:-}
+  PAPERLESS_CSRF_TRUSTED_ORIGINS: ${PAPERLESS_CSRF_TRUSTED_ORIGINS:-}
   PAPERLESS_TIME_ZONE: ${TZ}
   PAPERLESS_APP_TITLE: ${PAPERLESS_APP_TITLE:-Paperless-ngx}
   # Office-Dokumente und E-Mails über Tika und Gotenberg
